@@ -680,7 +680,7 @@ wheels = [
 ]
 
 [[package]]
-name = "lagos-spatial-arbitrage"
+name = "lagos-apartment-pricing"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
