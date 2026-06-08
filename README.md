@@ -2,7 +2,7 @@
 
 **Interactive Map:** [here](https://drjollof.github.io/lagos-apartment-pricing/)
 
-**Main Notebook:** [here](notebooks/gwr-modeling.ipynb)
+**Main Notebook:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/drjollof/lagos-apartment-pricing/blob/main/notebooks/gwr-modeling.ipynb)
 
 
 ## Overview
